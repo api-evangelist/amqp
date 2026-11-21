@@ -1,3 +1,4 @@
+aid: amqp
 deliveryModel:
   model: unknown
   open_source: false
@@ -21,7 +22,7 @@ accessModel:
   source:
   - plans
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amqp.png
 name: AMQP
@@ -41,7 +42,8 @@ tags:
 created: '2025'
 modified: '2026-04-19'
 apis:
-- name: AMQP Messaging API
+- aid: amqp:amqp-messaging-api
+  name: AMQP Messaging API
   description: AsyncAPI specification for AMQP messaging patterns including publish/subscribe, request/reply, and point-to-point messaging via exchanges, queues, and bindings.
   properties:
   - type: AsyncAPI
